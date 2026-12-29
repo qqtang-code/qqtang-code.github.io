@@ -1,0 +1,358 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 1110" width="400" height="1110" font-family="Arial, sans-serif">
+<title>Efficient LLM Inference</title>
+<desc>Research timeline. OTT, Accurate KV Cache Quantization with Outlier Tokens Tracing (arXiv 2505.10938). CaliDrop, Recovering Semantic Loss in Extreme KV Cache Compression via Query-Based Calibration (arXiv 2507.19906). LOOM-Scope, a comprehensive and efficient LOng-cOntext Model evaluation framework (arXiv 2507.04723). Elastic Attention, Test-time Adaptive Sparsity Ratios for Efficient Transformers (arXiv 2601.17367). Flux Attention, Context-Aware Hybrid Attention for Efficient LLMs Inference (arXiv 2604.07394). Meta-Infer, Core Contributor, Model–System–Hardware Co-design.</desc>
+<rect x=".5" y=".5" width="399" height="1109" rx="18" fill="#101827" stroke="#344457"/>
+
+<defs>
+      <clipPath id="frame"><rect x="1" y="1" width="398" height="1108" rx="17"/></clipPath>
+      <linearGradient id="sky" x2="1" y2=".22">
+        <stop stop-color="#092c3b"/><stop offset=".49" stop-color="#102341"/><stop offset="1" stop-color="#241d48"/>
+      </linearGradient>
+      <linearGradient id="rail" gradientUnits="userSpaceOnUse" x1="115" x2="987"><stop offset="0.0" stop-color="#50d6bc"/><stop offset="0.25" stop-color="#49c9e6"/><stop offset="0.5" stop-color="#67bffa"/><stop offset="0.75" stop-color="#81afff"/><stop offset="1.0" stop-color="#ba9aff"/></linearGradient>
+      <linearGradient id="wave" gradientUnits="userSpaceOnUse" x2="51">
+        <stop stop-color="white"/><stop offset=".6" stop-color="white" stop-opacity=".8"/><stop offset="1" stop-color="white" stop-opacity="0"/>
+      </linearGradient>
+      <mask id="fade" maskUnits="userSpaceOnUse" x="0" y="0" width="400" height="64">
+        <rect width="400" height="64" fill="url(#wave)"/>
+      </mask>
+      <pattern id="grid" width="14" height="14" patternUnits="userSpaceOnUse">
+        <circle cx="7" cy="7" r="1" fill="#d5e9ff" opacity=".13"/>
+      </pattern>
+      <radialGradient id="halo"><stop stop-color="white" stop-opacity=".10"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+    </defs><g clip-path="url(#frame)">
+    <rect width="400" height="64" fill="url(#sky)"/>
+    <rect width="400" height="64" fill="url(#grid)"/>
+<g transform="translate(0 0) scale(1 1)" opacity=".53" mask="url(#fade)">
+<g class="wave" style="--delay:0.00s">
+<path d="M-4 4 C21.419999999999998 44 28.05 -17.0 51 29.0" fill="none" stroke="#5ae8d1" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g class="wave" style="--delay:-0.24s">
+<path d="M-4 11 C21.419999999999998 51 28.05 -14.350000000000001 51 29.65" fill="none" stroke="#5ae8d1" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g class="wave" style="--delay:-0.48s">
+<path d="M-4 18 C21.419999999999998 58 28.05 -11.7 51 30.3" fill="none" stroke="#5ae8d1" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g class="wave" style="--delay:-0.72s">
+<path d="M-4 25 C21.419999999999998 65 28.05 -9.05 51 30.95" fill="none" stroke="#5ae8d1" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g class="wave" style="--delay:-0.96s">
+<path d="M-4 32 C21.419999999999998 72 28.05 -6.399999999999999 51 31.6" fill="none" stroke="#5ae8d1" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g class="wave" style="--delay:-1.20s">
+<path d="M-4 39 C21.419999999999998 79 28.05 -3.75 51 32.25" fill="none" stroke="#5ae8d1" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g class="wave" style="--delay:-1.44s">
+<path d="M-4 46 C21.419999999999998 86 28.05 -1.1000000000000014 51 32.9" fill="none" stroke="#5ae8d1" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g class="wave" style="--delay:-1.68s">
+<path d="M-4 53 C21.419999999999998 93 28.05 1.5499999999999972 51 33.55" fill="none" stroke="#5ae8d1" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g class="wave" style="--delay:-1.92s">
+<path d="M-4 60 C21.419999999999998 100 28.05 4.200000000000003 51 34.2" fill="none" stroke="#5ae8d1" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<g transform="translate(400 0) scale(-1 1)" opacity=".53" mask="url(#fade)">
+<g class="wave" style="--delay:-2.00s">
+<path d="M-4 4 C21.419999999999998 44 28.05 -17.0 51 29.0" fill="none" stroke="#ccadff" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g class="wave" style="--delay:-2.24s">
+<path d="M-4 11 C21.419999999999998 51 28.05 -14.350000000000001 51 29.65" fill="none" stroke="#ccadff" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g class="wave" style="--delay:-2.48s">
+<path d="M-4 18 C21.419999999999998 58 28.05 -11.7 51 30.3" fill="none" stroke="#ccadff" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g class="wave" style="--delay:-2.72s">
+<path d="M-4 25 C21.419999999999998 65 28.05 -9.05 51 30.95" fill="none" stroke="#ccadff" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g class="wave" style="--delay:-2.96s">
+<path d="M-4 32 C21.419999999999998 72 28.05 -6.399999999999999 51 31.6" fill="none" stroke="#ccadff" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g class="wave" style="--delay:-3.20s">
+<path d="M-4 39 C21.419999999999998 79 28.05 -3.75 51 32.25" fill="none" stroke="#ccadff" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g class="wave" style="--delay:-3.44s">
+<path d="M-4 46 C21.419999999999998 86 28.05 -1.1000000000000014 51 32.9" fill="none" stroke="#ccadff" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g class="wave" style="--delay:-3.68s">
+<path d="M-4 53 C21.419999999999998 93 28.05 1.5499999999999972 51 33.55" fill="none" stroke="#ccadff" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g class="wave" style="--delay:-3.92s">
+<path d="M-4 60 C21.419999999999998 100 28.05 4.200000000000003 51 34.2" fill="none" stroke="#ccadff" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<rect width="400" y="64" height="69" fill="#50d6bc" opacity=".08"/>
+<rect width="400" y="549" height="77" fill="#81afff" opacity=".08"/>
+<rect width="400" y="887" height="92" fill="#ba9aff" opacity=".08"/>
+</g>
+<text x="200.0" y="41" fill="#f5fbff" font-size="25" font-weight="700" letter-spacing="-1" text-anchor="middle">Efficient LLM Inference</text>
+<text x="48" y="86" fill="#49c9e6" font-size="15" font-weight="700" letter-spacing="0" text-anchor="start">2025</text>
+<g transform="translate(323 96) scale(0.52) translate(-108 -40)">
+<g class="phase" style="--delay:0.00s">
+<g class="cell" style="--delay:0.00s">
+<rect x="5" y="9" width="10" height="10" rx="2" fill="#49c9e6" opacity="0.95"/>
+<rect x="5" y="22" width="10" height="10" rx="2" fill="#49c9e6" opacity="0.95"/>
+<rect x="5" y="35" width="10" height="10" rx="2" fill="#49c9e6" opacity="0.95"/>
+<rect x="5" y="48" width="10" height="10" rx="2" fill="#49c9e6" opacity="0.95"/>
+<rect x="5" y="61" width="10" height="10" rx="2" fill="#49c9e6" opacity="0.95"/>
+</g>
+<g class="cell" style="--delay:0.07s">
+<rect x="18" y="9" width="10" height="10" rx="2" fill="#49c9e6" opacity="0.32"/>
+<rect x="18" y="22" width="10" height="10" rx="2" fill="#49c9e6" opacity="0.32"/>
+<rect x="18" y="35" width="10" height="10" rx="2" fill="#49c9e6" opacity="0.32"/>
+<rect x="18" y="48" width="10" height="10" rx="2" fill="#49c9e6" opacity="0.32"/>
+<rect x="18" y="61" width="10" height="10" rx="2" fill="#49c9e6" opacity="0.32"/>
+</g>
+<g class="cell" style="--delay:0.14s">
+<rect x="31" y="9" width="10" height="10" rx="2" fill="#49c9e6" opacity="0.32"/>
+<rect x="31" y="22" width="10" height="10" rx="2" fill="#49c9e6" opacity="0.32"/>
+<rect x="31" y="35" width="10" height="10" rx="2" fill="#49c9e6" opacity="0.32"/>
+<rect x="31" y="48" width="10" height="10" rx="2" fill="#49c9e6" opacity="0.32"/>
+<rect x="31" y="61" width="10" height="10" rx="2" fill="#49c9e6" opacity="0.32"/>
+</g>
+<g class="cell" style="--delay:0.21s">
+<rect x="44" y="9" width="10" height="10" rx="2" fill="#49c9e6" opacity="0.32"/>
+<rect x="44" y="22" width="10" height="10" rx="2" fill="#49c9e6" opacity="0.32"/>
+<rect x="44" y="35" width="10" height="10" rx="2" fill="#49c9e6" opacity="0.32"/>
+<rect x="44" y="48" width="10" height="10" rx="2" fill="#49c9e6" opacity="0.32"/>
+<rect x="44" y="61" width="10" height="10" rx="2" fill="#49c9e6" opacity="0.32"/>
+</g>
+<g class="cell" style="--delay:0.28s">
+<rect x="57" y="9" width="10" height="10" rx="2" fill="#49c9e6" opacity="0.95"/>
+<rect x="57" y="22" width="10" height="10" rx="2" fill="#49c9e6" opacity="0.95"/>
+<rect x="57" y="35" width="10" height="10" rx="2" fill="#49c9e6" opacity="0.95"/>
+<rect x="57" y="48" width="10" height="10" rx="2" fill="#49c9e6" opacity="0.95"/>
+<rect x="57" y="61" width="10" height="10" rx="2" fill="#49c9e6" opacity="0.95"/>
+</g>
+<g class="cell" style="--delay:0.35s">
+<rect x="70" y="9" width="10" height="10" rx="2" fill="#49c9e6" opacity="0.32"/>
+<rect x="70" y="22" width="10" height="10" rx="2" fill="#49c9e6" opacity="0.32"/>
+<rect x="70" y="35" width="10" height="10" rx="2" fill="#49c9e6" opacity="0.32"/>
+<rect x="70" y="48" width="10" height="10" rx="2" fill="#49c9e6" opacity="0.32"/>
+<rect x="70" y="61" width="10" height="10" rx="2" fill="#49c9e6" opacity="0.32"/>
+</g>
+<g class="cell" style="--delay:1.06s">
+<rect x="164" y="9" width="10" height="10" rx="2" fill="#49c9e6" opacity="0.95"/>
+<rect x="177" y="9" width="10" height="10" rx="2" fill="#49c9e6" opacity="0.55"/>
+<rect x="190" y="9" width="10" height="10" rx="2" fill="#49c9e6" opacity="0.95"/>
+<rect x="164" y="22" width="10" height="10" rx="2" fill="#49c9e6" opacity="0.95"/>
+<rect x="177" y="22" width="10" height="10" rx="2" fill="#49c9e6" opacity="0.55"/>
+<rect x="190" y="22" width="10" height="10" rx="2" fill="#49c9e6" opacity="0.95"/>
+<rect x="164" y="35" width="10" height="10" rx="2" fill="#49c9e6" opacity="0.95"/>
+<rect x="177" y="35" width="10" height="10" rx="2" fill="#49c9e6" opacity="0.55"/>
+<rect x="190" y="35" width="10" height="10" rx="2" fill="#49c9e6" opacity="0.95"/>
+<rect x="164" y="48" width="10" height="10" rx="2" fill="#49c9e6" opacity="0.95"/>
+<rect x="177" y="48" width="10" height="10" rx="2" fill="#49c9e6" opacity="0.55"/>
+<rect x="190" y="48" width="10" height="10" rx="2" fill="#49c9e6" opacity="0.95"/>
+<rect x="164" y="61" width="10" height="10" rx="2" fill="#49c9e6" opacity="0.95"/>
+<rect x="177" y="61" width="10" height="10" rx="2" fill="#49c9e6" opacity="0.55"/>
+<rect x="190" y="61" width="10" height="10" rx="2" fill="#49c9e6" opacity="0.95"/>
+</g>
+<path d="M86 14 C114 14 111 30 134 30" fill="none" stroke="#49c9e6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="data" d="M86 14 C114 14 111 30 134 30 L152 40" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" pathLength="1" opacity="0" style="--delay:0.36s"/>
+<path d="M86 27 C114 27 111 35 134 35" fill="none" stroke="#49c9e6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="data" d="M86 27 C114 27 111 35 134 35 L152 40" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" pathLength="1" opacity="0" style="--delay:0.41s"/>
+<path d="M86 40 C114 40 111 40 134 40" fill="none" stroke="#49c9e6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="data" d="M86 40 C114 40 111 40 134 40 L152 40" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" pathLength="1" opacity="0" style="--delay:0.46s"/>
+<path d="M86 53 C114 53 111 45 134 45" fill="none" stroke="#49c9e6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="data" d="M86 53 C114 53 111 45 134 45 L152 40" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" pathLength="1" opacity="0" style="--delay:0.51s"/>
+<path d="M86 66 C114 66 111 50 134 50" fill="none" stroke="#49c9e6" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="data" d="M86 66 C114 66 111 50 134 50 L152 40" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" pathLength="1" opacity="0" style="--delay:0.56s"/>
+<path d="M135 40 h17 l-6 -6 M152 40 l-6 6" fill="none" stroke="#49c9e6" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</g></g>
+<text x="48" y="114" fill="#eff5ff" font-size="21" font-weight="700" letter-spacing="-0.5" text-anchor="start">Memory Efficiency</text>
+<text x="48" y="576" fill="#81afff" font-size="15" font-weight="700" letter-spacing="0" text-anchor="start">2026</text>
+<g transform="translate(323 586) scale(0.52) translate(-108 -40)">
+<g class="phase" style="--delay:0.42s">
+<path d="M17 20 C40 20 36 40 60 40" fill="none" stroke="#81afff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="12" cy="20" r="5" fill="#81afff"/>
+<path class="data" d="M17 20 C40 20 36 40 60 40" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" pathLength="1" opacity="0" style="--delay:1.42s"/>
+<path d="M17 40 C40 40 36 40 60 40" fill="none" stroke="#81afff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="12" cy="40" r="5" fill="#81afff"/>
+<path class="data" d="M17 40 C40 40 36 40 60 40" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" pathLength="1" opacity="0" style="--delay:1.49s"/>
+<path d="M17 60 C40 60 36 40 60 40" fill="none" stroke="#81afff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="12" cy="60" r="5" fill="#81afff"/>
+<path class="data" d="M17 60 C40 60 36 40 60 40" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" pathLength="1" opacity="0" style="--delay:1.56s"/>
+<path d="M60 40 l18 -18 18 18 -18 18 Z" fill="none" stroke="#81afff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="78" cy="40" r="4" fill="#81afff"/>
+<path d="M96 40 C119 40 116 18 140 18 l-5 -5 M140 18 l-5 5" fill="none" stroke="#81afff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="data" d="M96 40 C119 40 116 18 140 18" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" pathLength="1" opacity="0" style="--delay:2.18s"/>
+<g class="cell" style="--delay:2.70s">
+<rect x="151" y="4" width="8" height="8" rx="2" fill="#81afff" opacity="1"/>
+<rect x="151" y="14" width="8" height="8" rx="2" fill="#81afff" opacity="1"/>
+<rect x="151" y="24" width="8" height="8" rx="2" fill="#81afff" opacity="1"/>
+<rect x="161" y="4" width="8" height="8" rx="2" fill="#81afff" opacity="1"/>
+<rect x="161" y="14" width="8" height="8" rx="2" fill="#81afff" opacity="1"/>
+<rect x="161" y="24" width="8" height="8" rx="2" fill="#81afff" opacity="1"/>
+<rect x="171" y="4" width="8" height="8" rx="2" fill="#81afff" opacity="1"/>
+<rect x="171" y="14" width="8" height="8" rx="2" fill="#81afff" opacity="1"/>
+<rect x="171" y="24" width="8" height="8" rx="2" fill="#81afff" opacity="1"/>
+<rect x="181" y="4" width="8" height="8" rx="2" fill="#81afff" opacity="1"/>
+<rect x="181" y="14" width="8" height="8" rx="2" fill="#81afff" opacity="1"/>
+<rect x="181" y="24" width="8" height="8" rx="2" fill="#81afff" opacity="1"/>
+<rect x="191" y="4" width="8" height="8" rx="2" fill="#81afff" opacity="1"/>
+<rect x="191" y="14" width="8" height="8" rx="2" fill="#81afff" opacity="1"/>
+<rect x="191" y="24" width="8" height="8" rx="2" fill="#81afff" opacity="1"/>
+<rect x="201" y="4" width="8" height="8" rx="2" fill="#81afff" opacity="1"/>
+<rect x="201" y="14" width="8" height="8" rx="2" fill="#81afff" opacity="1"/>
+<rect x="201" y="24" width="8" height="8" rx="2" fill="#81afff" opacity="1"/>
+</g>
+<path d="M96 40 C119 40 116 62 140 62 l-5 -5 M140 62 l-5 5" fill="none" stroke="#81afff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="data" d="M96 40 C119 40 116 62 140 62" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" pathLength="1" opacity="0" style="--delay:2.56s"/>
+<g class="cell" style="--delay:3.08s">
+<rect x="151" y="48" width="8" height="8" rx="2" fill="#81afff" opacity="1"/>
+<rect x="151" y="58" width="8" height="8" rx="2" fill="#81afff" opacity="1"/>
+<rect x="151" y="68" width="8" height="8" rx="2" fill="#81afff" opacity="1"/>
+<rect x="161" y="48" width="8" height="8" rx="2" fill="#2c3d50" opacity="1"/>
+<rect x="161" y="58" width="8" height="8" rx="2" fill="#2c3d50" opacity="1"/>
+<rect x="161" y="68" width="8" height="8" rx="2" fill="#2c3d50" opacity="1"/>
+<rect x="171" y="48" width="8" height="8" rx="2" fill="#2c3d50" opacity="1"/>
+<rect x="171" y="58" width="8" height="8" rx="2" fill="#2c3d50" opacity="1"/>
+<rect x="171" y="68" width="8" height="8" rx="2" fill="#2c3d50" opacity="1"/>
+<rect x="181" y="48" width="8" height="8" rx="2" fill="#2c3d50" opacity="1"/>
+<rect x="181" y="58" width="8" height="8" rx="2" fill="#2c3d50" opacity="1"/>
+<rect x="181" y="68" width="8" height="8" rx="2" fill="#81afff" opacity="1"/>
+<rect x="191" y="48" width="8" height="8" rx="2" fill="#2c3d50" opacity="1"/>
+<rect x="191" y="58" width="8" height="8" rx="2" fill="#81afff" opacity="1"/>
+<rect x="191" y="68" width="8" height="8" rx="2" fill="#81afff" opacity="1"/>
+<rect x="201" y="48" width="8" height="8" rx="2" fill="#81afff" opacity="1"/>
+<rect x="201" y="58" width="8" height="8" rx="2" fill="#81afff" opacity="1"/>
+<rect x="201" y="68" width="8" height="8" rx="2" fill="#81afff" opacity="1"/>
+</g>
+</g></g>
+<text x="48" y="604" fill="#eff5ff" font-size="21" font-weight="700" letter-spacing="-0.5" text-anchor="start">Adaptive Attention</text>
+<text x="48" y="918" fill="#ba9aff" font-size="15" font-weight="700" letter-spacing="0" text-anchor="start">Present</text>
+<g transform="translate(323 928) scale(0.52) translate(-108 -40)">
+<g class="phase" style="--delay:0.84s">
+<g class="cell" style="--delay:3.40s">
+<path d="M6 27 L28 16" fill="none" stroke="#ba9aff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M6 27 L28 40" fill="none" stroke="#ba9aff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M6 27 L28 64" fill="none" stroke="#ba9aff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M6 53 L28 16" fill="none" stroke="#ba9aff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M6 53 L28 40" fill="none" stroke="#ba9aff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M6 53 L28 64" fill="none" stroke="#ba9aff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M28 16 L50 27" fill="none" stroke="#ba9aff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M28 16 L50 53" fill="none" stroke="#ba9aff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M28 40 L50 27" fill="none" stroke="#ba9aff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M28 40 L50 53" fill="none" stroke="#ba9aff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M28 64 L50 27" fill="none" stroke="#ba9aff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M28 64 L50 53" fill="none" stroke="#ba9aff" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="6" cy="27" r="5" fill="#ba9aff"/>
+<circle cx="6" cy="53" r="5" fill="#ba9aff"/>
+<circle cx="28" cy="16" r="5" fill="#ba9aff"/>
+<circle cx="28" cy="40" r="5" fill="#ba9aff"/>
+<circle cx="28" cy="64" r="5" fill="#ba9aff"/>
+<circle cx="50" cy="27" r="5" fill="#ba9aff"/>
+<circle cx="50" cy="53" r="5" fill="#ba9aff"/>
+</g>
+<path d="M61 35 h18 l-4 -4 M79 45 h-18 l4 4" fill="none" stroke="#ba9aff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="data" d="M61 35 h18" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" pathLength="1" opacity="0" style="--delay:3.68s"/>
+<path d="M136 35 h18 l-4 -4 M154 45 h-18 l4 4" fill="none" stroke="#ba9aff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path class="data" d="M136 35 h18" fill="none" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round" pathLength="1" opacity="0" style="--delay:4.28s"/>
+<g class="cell" style="--delay:4.05s">
+<rect x="87" y="16" width="42" height="13" rx="2" fill="#ba9aff" opacity="0.9"/>
+<circle cx="94" cy="22.5" r="2" fill="#101827"/>
+<path d="M114 22.5 h9" fill="none" stroke="#101827" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="87" y="34" width="42" height="13" rx="2" fill="#ba9aff" opacity="0.9"/>
+<circle cx="94" cy="40.5" r="2" fill="#101827"/>
+<path d="M114 40.5 h9" fill="none" stroke="#101827" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="87" y="52" width="42" height="13" rx="2" fill="#ba9aff" opacity="0.9"/>
+<circle cx="94" cy="58.5" r="2" fill="#101827"/>
+<path d="M114 58.5 h9" fill="none" stroke="#101827" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<g class="cell" style="--delay:4.75s">
+<path d="M174 19 v-6 M174 61 v6 M168 25 h-6 M210 25 h6" fill="none" stroke="#ba9aff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M184 19 v-6 M184 61 v6 M168 35 h-6 M210 35 h6" fill="none" stroke="#ba9aff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M194 19 v-6 M194 61 v6 M168 45 h-6 M210 45 h6" fill="none" stroke="#ba9aff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M204 19 v-6 M204 61 v6 M168 55 h-6 M210 55 h6" fill="none" stroke="#ba9aff" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M168 19 h42 v42 h-42 Z" fill="none" stroke="#ba9aff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="175" y="26" width="8" height="8" rx="2" fill="#ba9aff" opacity="1"/>
+<rect x="175" y="36" width="8" height="8" rx="2" fill="#ba9aff" opacity="0.6"/>
+<rect x="175" y="46" width="8" height="8" rx="2" fill="#ba9aff" opacity="0.6"/>
+<rect x="185" y="26" width="8" height="8" rx="2" fill="#ba9aff" opacity="0.6"/>
+<rect x="185" y="36" width="8" height="8" rx="2" fill="#ba9aff" opacity="1"/>
+<rect x="185" y="46" width="8" height="8" rx="2" fill="#ba9aff" opacity="0.6"/>
+<rect x="195" y="26" width="8" height="8" rx="2" fill="#ba9aff" opacity="0.6"/>
+<rect x="195" y="36" width="8" height="8" rx="2" fill="#ba9aff" opacity="0.6"/>
+<rect x="195" y="46" width="8" height="8" rx="2" fill="#ba9aff" opacity="1"/>
+</g>
+</g></g>
+<text x="48" y="943" fill="#eff5ff" font-size="18" font-weight="700" letter-spacing="-0.45" text-anchor="start">Model–System–Hardware</text>
+<text x="48" y="965" fill="#eff5ff" font-size="18" font-weight="700" letter-spacing="-0.45" text-anchor="start">Co-design</text>
+<path d="M23 158 L23 288" pathLength="1" fill="none" stroke="#50d6bc" stroke-width="2" class="line" style="--delay:0.52s;--time:0.62s"/>
+<path d="M23 288 L23 429" pathLength="1" fill="none" stroke="#49c9e6" stroke-width="2" class="line" style="--delay:1.14s;--time:0.62s"/>
+<path d="M23 429 L23 648" pathLength="1" fill="none" stroke="#67bffa" stroke-width="2" class="line" style="--delay:1.76s;--time:0.62s"/>
+<path d="M23 648 L23 777" pathLength="1" fill="none" stroke="#81afff" stroke-width="2" class="line" style="--delay:2.38s;--time:0.62s"/>
+<path d="M23 777 L23 1007" pathLength="1" fill="none" stroke="#ba9aff" stroke-width="2" class="line" style="--delay:3.00s;--time:0.62s"/>
+<circle class="node" cx="23" cy="158" r="15" fill="none" stroke="#50d6bc" stroke-width="2" opacity="0" style="--delay:0.52s"/>
+<circle cx="23" cy="158" r="15" fill="#50d6bc" opacity=".11"/>
+<circle cx="23" cy="158" r="9" fill="#50d6bc"/>
+<circle cx="23" cy="158" r="6.5" fill="#101827"/>
+<circle cx="23" cy="158" r="4" fill="#50d6bc"/>
+<g class="entry" style="--delay:0.42s">
+<text x="48" y="163" fill="#50d6bc" font-size="14" font-weight="700" letter-spacing="1" text-anchor="start">MAY</text>
+<text x="100" y="163" fill="#b5c5d8" font-size="14" font-weight="600" letter-spacing="0" text-anchor="start">ACL 2025</text>
+<text x="48" y="194" fill="#eff5ff" font-size="22" font-weight="700" letter-spacing="-0.5" text-anchor="start">OTT</text>
+<text x="48" y="220" fill="#b5c5d8" font-size="16" font-weight="400" letter-spacing="0" text-anchor="start">Accurate KV Cache Quantization with</text>
+<text x="48" y="241" fill="#b5c5d8" font-size="16" font-weight="400" letter-spacing="0" text-anchor="start">Outlier Tokens Tracing</text>
+</g>
+<circle class="node" cx="23" cy="288" r="15" fill="none" stroke="#49c9e6" stroke-width="2" opacity="0" style="--delay:1.14s"/>
+<circle cx="23" cy="288" r="15" fill="#49c9e6" opacity=".11"/>
+<circle cx="23" cy="288" r="9" fill="#49c9e6"/>
+<circle cx="23" cy="288" r="6.5" fill="#101827"/>
+<circle cx="23" cy="288" r="4" fill="#49c9e6"/>
+<g class="entry" style="--delay:1.04s">
+<text x="48" y="293" fill="#49c9e6" font-size="14" font-weight="700" letter-spacing="1" text-anchor="start">JUL</text>
+<text x="100" y="293" fill="#b5c5d8" font-size="14" font-weight="600" letter-spacing="0" text-anchor="start">arXiv</text>
+<text x="48" y="324" fill="#eff5ff" font-size="22" font-weight="700" letter-spacing="-0.5" text-anchor="start">CaliDrop</text>
+<text x="48" y="350" fill="#b5c5d8" font-size="16" font-weight="400" letter-spacing="0" text-anchor="start">Recovering Semantic Loss in Extreme KV</text>
+<text x="48" y="371" fill="#b5c5d8" font-size="16" font-weight="400" letter-spacing="0" text-anchor="start">Cache Compression via Query-Based</text>
+<text x="48" y="392" fill="#b5c5d8" font-size="16" font-weight="400" letter-spacing="0" text-anchor="start">Calibration</text>
+</g>
+<circle class="node" cx="23" cy="429" r="15" fill="none" stroke="#67bffa" stroke-width="2" opacity="0" style="--delay:1.76s"/>
+<circle cx="23" cy="429" r="15" fill="#67bffa" opacity=".11"/>
+<circle cx="23" cy="429" r="9" fill="#67bffa"/>
+<circle cx="23" cy="429" r="6.5" fill="#101827"/>
+<circle cx="23" cy="429" r="4" fill="#67bffa"/>
+<g class="entry" style="--delay:1.66s">
+<text x="48" y="434" fill="#67bffa" font-size="14" font-weight="700" letter-spacing="1" text-anchor="start">NOV</text>
+<text x="100" y="434" fill="#b5c5d8" font-size="14" font-weight="600" letter-spacing="0" text-anchor="start">Core Contributor</text>
+<text x="48" y="465" fill="#eff5ff" font-size="22" font-weight="700" letter-spacing="-0.5" text-anchor="start">LOOM-Scope</text>
+<text x="48" y="491" fill="#b5c5d8" font-size="16" font-weight="400" letter-spacing="0" text-anchor="start">a comprehensive and efficient</text>
+<text x="48" y="512" fill="#b5c5d8" font-size="16" font-weight="400" letter-spacing="0" text-anchor="start">LOng-cOntext Model evaluation</text>
+<text x="48" y="533" fill="#b5c5d8" font-size="16" font-weight="400" letter-spacing="0" text-anchor="start">framework</text>
+</g>
+<circle class="node" cx="23" cy="648" r="15" fill="none" stroke="#81afff" stroke-width="2" opacity="0" style="--delay:2.38s"/>
+<circle cx="23" cy="648" r="15" fill="#81afff" opacity=".11"/>
+<circle cx="23" cy="648" r="9" fill="#81afff"/>
+<circle cx="23" cy="648" r="6.5" fill="#101827"/>
+<circle cx="23" cy="648" r="4" fill="#81afff"/>
+<g class="entry" style="--delay:2.28s">
+<text x="48" y="653" fill="#81afff" font-size="14" font-weight="700" letter-spacing="1" text-anchor="start">JAN</text>
+<text x="100" y="653" fill="#b5c5d8" font-size="14" font-weight="600" letter-spacing="0" text-anchor="start">ICML 2026</text>
+<text x="48" y="684" fill="#eff5ff" font-size="22" font-weight="700" letter-spacing="-0.5" text-anchor="start">Elastic Attention</text>
+<text x="48" y="710" fill="#b5c5d8" font-size="16" font-weight="400" letter-spacing="0" text-anchor="start">Test-time Adaptive Sparsity Ratios for</text>
+<text x="48" y="731" fill="#b5c5d8" font-size="16" font-weight="400" letter-spacing="0" text-anchor="start">Efficient Transformers</text>
+</g>
+<circle class="node" cx="23" cy="777" r="15" fill="none" stroke="#ba9aff" stroke-width="2" opacity="0" style="--delay:3.00s"/>
+<circle cx="23" cy="777" r="15" fill="#ba9aff" opacity=".11"/>
+<circle cx="23" cy="777" r="9" fill="#ba9aff"/>
+<circle cx="23" cy="777" r="6.5" fill="#101827"/>
+<circle cx="23" cy="777" r="4" fill="#ba9aff"/>
+<g class="entry" style="--delay:2.90s">
+<text x="48" y="782" fill="#ba9aff" font-size="14" font-weight="700" letter-spacing="1" text-anchor="start">APR</text>
+<text x="100" y="782" fill="#b5c5d8" font-size="14" font-weight="600" letter-spacing="0" text-anchor="start">NeurIPS 2026</text>
+<text x="48" y="813" fill="#eff5ff" font-size="22" font-weight="700" letter-spacing="-0.5" text-anchor="start">Flux Attention</text>
+<text x="48" y="839" fill="#b5c5d8" font-size="16" font-weight="400" letter-spacing="0" text-anchor="start">Context-Aware Hybrid Attention for</text>
+<text x="48" y="860" fill="#b5c5d8" font-size="16" font-weight="400" letter-spacing="0" text-anchor="start">Efficient LLMs Inference</text>
+</g>
+<circle class="node" cx="23" cy="1007" r="15" fill="none" stroke="#ba9aff" stroke-width="2" opacity="0" style="--delay:3.62s"/>
+<circle cx="23" cy="1007" r="15" fill="#ba9aff" opacity=".11"/>
+<circle cx="23" cy="1007" r="9" fill="#ba9aff"/>
+<circle cx="23" cy="1007" r="6.5" fill="#101827"/>
+<circle cx="23" cy="1007" r="4" fill="#ba9aff"/>
+<g class="entry" style="--delay:3.52s">
+<text x="48" y="1012" fill="#ba9aff" font-size="14" font-weight="700" letter-spacing="1" text-anchor="start">NOW</text>
+<text x="100" y="1012" fill="#b5c5d8" font-size="14" font-weight="600" letter-spacing="0" text-anchor="start">Core Contributor</text>
+<text x="48" y="1043" fill="#eff5ff" font-size="22" font-weight="700" letter-spacing="-0.5" text-anchor="start">Meta-Infer</text>
+<text x="48" y="1071" fill="#b5c5d8" font-size="16" font-weight="400" letter-spacing="0" text-anchor="start">Long-context LLM inference engine</text>
+</g></svg>
